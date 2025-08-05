@@ -1,0 +1,26 @@
+[
+  {
+    "id": "n1_001",
+    "road": "N1",
+    "name": "Maputo – Zimpeto",
+    "from": [-25.9683, 32.5732],
+    "to": [-25.9601, 32.5705],
+    "speed_limit_kmh": 60
+  },
+  {
+    "id": "n1_002",
+    "road": "N1",
+    "name": "Zimpeto – Marracuene",
+    "from": [-25.9601, 32.5705],
+    "to": [-25.8753, 32.5777],
+    "speed_limit_kmh": 80
+  },
+  {
+    "id": "n1_003",
+    "road": "N1",
+    "name": "Marracuene – Manhiça",
+    "from": [-25.8753, 32.5777],
+    "to": [-25.4051, 32.8074],
+    "speed_limit_kmh": 100
+  }
+]
